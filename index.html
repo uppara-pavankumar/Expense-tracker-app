@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Expense Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="top">
+      <h2>Expense Tracker</h2>
+      <div class="controls">
+        <button id="reset-demo" class="small-btn">Reset demo</button>
+        <button id="clear-all" class="small-btn ghost">Clear all</button>
+      </div>
+    </header>
+
+    <div class="balance">
+      <h3>Your Balance</h3>
+      <h2 id="balance">₹0</h2>
+    </div>
+
+    <div class="inc-exp-container">
+      <div>
+        <h4>Income</h4>
+        <p id="money-plus" class="money plus">+₹0</p>
+      </div>
+      <div>
+        <h4>Expense</h4>
+        <p id="money-minus" class="money minus">-₹0</p>
+      </div>
+    </div>
+
+    <form id="form" class="txn-form">
+      <input type="text" id="text" placeholder="Description (e.g. Salary, Groceries)" required />
+      <input type="number" id="amount" placeholder="Amount" step="0.01" required />
+
+      <div class="btn-group">
+        <button type="button" id="add-income" class="btn-income">Add Income</button>
+        <button type="button" id="add-expense" class="btn-expense">Add Expense</button>
+      </div>
+    </form>
+
+    <ul id="list" class="txn-list" aria-live="polite"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
